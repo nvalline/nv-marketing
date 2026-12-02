@@ -25,8 +25,8 @@ export default function Hero() {
 						<p className={styles.hero__contact_info}>Midway, UT</p>
 						<div className={styles.hero__phone}>
 							<Image src={phone} alt='phone' height={24} width={24} />
-							<a href='tel:801-742-1290' className={styles.hero__contact_info}>
-								(801) 742-1290
+							<a href='tel:+14353510859' className={styles.hero__contact_info}>
+								(435) 351-0859
 							</a>
 						</div>
 						<div className={styles.hero__email}>

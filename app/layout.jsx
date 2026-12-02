@@ -2,6 +2,7 @@ import Script from 'next/script';
 import GoogleAnalytics from './GoogleAnalytics';
 
 // Components
+import ChatWidget from './components/misc/ChatWidget';
 import Footer from './components/footer/Footer';
 import Header from './components/header/Header';
 
@@ -23,7 +24,7 @@ const organizationSchema = {
 		addressRegion: 'UT',
 		addressCountry: 'US'
 	},
-	telephone: '+18017421290',
+	telephone: '+14353510859',
 	sameAs: [
 		'https://www.facebook.com/nvmarketingllc',
 		'https://www.instagram.com/nv_marketing_llc/'
@@ -90,6 +91,7 @@ export default function RootLayout({
 				<Header />
 				{children}
 				<Footer />
+				<ChatWidget />
 			</body>
 		</html>
 	);
