@@ -24,7 +24,7 @@ export default function PricingCta() {
 				</Link>
 				<p className={styles.cta__secondary}>
 					or call us directly at{' '}
-					<a href='tel:+18017421290'>(801) 742-1290</a>
+					<a href='tel:+14353510859'>(435) 351-0859</a>
 				</p>
 			</div>
 		</section>

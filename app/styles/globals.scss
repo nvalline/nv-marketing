@@ -102,3 +102,8 @@ section {
 		height: 40px;
 	}
 }
+
+// Hide the LeadConnector chat widget on excluded pages (see components/misc/ChatWidget.jsx)
+body.hide-chat-widget chat-widget {
+	display: none !important;
+}
