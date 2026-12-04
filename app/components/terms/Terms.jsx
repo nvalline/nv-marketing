@@ -8,7 +8,7 @@ export default function Terms() {
 				<div className={styles.terms__header}>
 					<h1 className={styles.terms__title}>Website Terms of Use</h1>
 					<p className={styles.terms__effective_date}>
-						NV Marketing, LLC &mdash; Effective Date: June 24, 2026
+						NV Marketing, LLC &mdash; Effective Date: December 3, 2026
 					</p>
 				</div>
 
@@ -193,7 +193,86 @@ export default function Terms() {
 				{/* Section 11 */}
 				<div className={styles.terms__section}>
 					<h2 className={styles.terms__section_title}>
-						11. Changes to These Terms
+						11. Text Messaging (SMS) Terms
+					</h2>
+					<p className={styles.terms__text}>
+						NV Marketing, LLC offers text messaging (SMS) so that prospective
+						and current clients can communicate with us. By providing your
+						mobile phone number and agreeing to receive text messages from us
+						&mdash; for example, through the chat widget on the Site or by
+						texting us directly &mdash; you consent to receive text messages
+						from NV Marketing, LLC at that number. These terms apply to our text
+						messaging program:
+					</p>
+					<ul className={styles.terms__list}>
+						<li className={styles.terms__list_item}>
+							<strong>Program description:</strong> messages may relate to your
+							inquiry, our services, scheduling and appointment reminders,
+							project updates, and customer support.
+						</li>
+						<li className={styles.terms__list_item}>
+							<strong>Consent not required for purchase:</strong> consent to
+							receive text messages is not a condition of purchasing any goods or
+							services.
+						</li>
+						<li className={styles.terms__list_item}>
+							<strong>Message frequency:</strong> message frequency varies based
+							on your inquiry and our ongoing communications with you.
+						</li>
+						<li className={styles.terms__list_item}>
+							<strong>Costs:</strong> message and data rates may apply, according
+							to your mobile carrier&apos;s plan.
+						</li>
+						<li className={styles.terms__list_item}>
+							<strong>Opting out:</strong> you can cancel text messages at any
+							time by replying <strong>STOP</strong> to any message. After you
+							reply STOP, we will send one final message confirming that you have
+							been unsubscribed, and you will no longer receive text messages from
+							us. If you later want to receive text messages again, you may opt
+							back in by submitting a new request through the chat widget on the
+							Site and agreeing to receive text messages.
+						</li>
+						<li className={styles.terms__list_item}>
+							<strong>Help:</strong> reply <strong>HELP</strong> to any message
+							for assistance, or contact us at{' '}
+							<a
+								href='mailto:contact@nv-marketing.com'
+								className={styles.terms__link}
+							>
+								contact@nv-marketing.com
+							</a>{' '}
+							or{' '}
+							<a href='tel:+14353510859' className={styles.terms__link}>
+								(435) 351-0859
+							</a>
+							.
+						</li>
+						<li className={styles.terms__list_item}>
+							<strong>Carriers:</strong> mobile carriers are not liable for
+							delayed or undelivered messages.
+						</li>
+						<li className={styles.terms__list_item}>
+							<strong>Changing your number:</strong> if you change or deactivate
+							your mobile phone number, please let us know or reply STOP from that
+							number so that we do not send messages to its new owner.
+						</li>
+					</ul>
+					<p className={styles.terms__text} style={{ marginTop: '0.75rem' }}>
+						For details on how we handle the information collected through our
+						text messaging program, including our commitment not to share
+						mobile information or text messaging opt-in data with third parties
+						for marketing or promotional purposes, please see Section 6 of our{' '}
+						<a href='/privacy' className={styles.terms__link}>
+							Privacy Policy
+						</a>
+						.
+					</p>
+				</div>
+
+				{/* Section 12 */}
+				<div className={styles.terms__section}>
+					<h2 className={styles.terms__section_title}>
+						12. Changes to These Terms
 					</h2>
 					<p className={styles.terms__text}>
 						We may revise these Terms from time to time at our sole discretion.
@@ -204,10 +283,10 @@ export default function Terms() {
 					</p>
 				</div>
 
-				{/* Section 12 */}
+				{/* Section 13 */}
 				<div className={styles.terms__section}>
 					<h2 className={styles.terms__section_title}>
-						12. Governing Law
+						13. Governing Law
 					</h2>
 					<p className={styles.terms__text}>
 						These Terms shall be governed by and construed in accordance with
@@ -218,9 +297,9 @@ export default function Terms() {
 					</p>
 				</div>
 
-				{/* Section 13 */}
+				{/* Section 14 */}
 				<div className={styles.terms__section}>
-					<h2 className={styles.terms__section_title}>13. Contact Us</h2>
+					<h2 className={styles.terms__section_title}>14. Contact Us</h2>
 					<p className={styles.terms__text}>
 						If you have any questions about these Terms, please contact us at{' '}
 						<a
