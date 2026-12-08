@@ -8,7 +8,7 @@ export default function Terms() {
 				<div className={styles.terms__header}>
 					<h1 className={styles.terms__title}>Website Terms of Use</h1>
 					<p className={styles.terms__effective_date}>
-						NV Marketing, LLC &mdash; Effective Date: December 3, 2026
+						NV Marketing, LLC &mdash; Effective Date: December 7, 2026
 					</p>
 				</div>
 
@@ -38,7 +38,7 @@ export default function Terms() {
 					<p className={styles.terms__text}>
 						These Terms govern your use of the Site only. They do not govern the
 						paid services we provide to clients. Our website design, website
-						development, search engine optimization (SEO), and hosting services
+						development, reputation management, and hosting services
 						are provided under a separate Master Service Agreement and the
 						related Terms of Service. If there is any conflict between these
 						Terms and a signed Master Service Agreement regarding our services,

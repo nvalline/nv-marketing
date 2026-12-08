@@ -8,8 +8,7 @@ import styles from '../../styles/components/services/ServiceHubSection.module.sc
 const SERVICE_HREFS = {
 	'web design': '/services/web-design',
 	'web development': '/services/web-development',
-	'seo': '/services/seo',
-	'seo services': '/services/seo'
+	'reputation management': '/services/reputation-management'
 };
 
 const getServices = async () => {

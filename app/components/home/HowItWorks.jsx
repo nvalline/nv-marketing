@@ -55,9 +55,6 @@ export default function HowItWorks() {
 			<div className={styles.how_it_works__wrapper}>
 				<div className={styles.how_it_works__header_block}>
 					<h2 className={styles.how_it_works__heading}>How It Works</h2>
-					<p className={styles.how_it_works__pricing}>
-						Packages starting at <span>$150&nbsp;/&nbsp;month</span>
-					</p>
 				</div>
 				<ol ref={stepsRef} className={styles.how_it_works__steps}>
 					{steps.map((step, index) => (

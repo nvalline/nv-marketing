@@ -74,9 +74,9 @@ const faqs = [
 			'Most projects move from kickoff to final approval in 1–4 weeks, depending on scope and revision rounds. We keep the process tight so you can start seeing results sooner.'
 	},
 	{
-		question: 'What does the monthly subscription include?',
+		question: 'Do you provide hosting and ongoing support?',
 		answer:
-			'Your subscription covers design, hosting, and ongoing support, everything you need to keep your site live, fast, and up to date. No surprise bills, no technical headaches.'
+			'Yes. We handle hosting and ongoing support, everything you need to keep your site live, fast, and up to date. No technical headaches.'
 	},
 	{
 		question:

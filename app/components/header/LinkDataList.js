@@ -10,9 +10,8 @@ export const linkList = [
 		children: [
 			{ title: 'Web Design', href: '/services/web-design' },
 			{ title: 'Web Development', href: '/services/web-development' },
-			{ title: 'SEO', href: '/services/seo' }
+			{ title: 'Reputation Management', href: '/services/reputation-management' }
 		]
 	},
-	{ title: 'Plans', href: '/plans' },
 	{ title: 'Blog', href: '/blog' }
 ];

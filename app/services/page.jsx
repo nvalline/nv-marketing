@@ -13,6 +13,22 @@ const servicesSchema = {
 	'@graph': [
 		{
 			'@type': 'Service',
+			name: 'Reputation Management',
+			description:
+				'Automated review generation and reputation management to help small businesses in the Intermountain region earn more 5-star Google reviews and win local search.',
+			provider: {
+				'@type': 'Organization',
+				name: 'NV Marketing',
+				url: 'https://nv-marketing.com'
+			},
+			areaServed: {
+				'@type': 'AdministrativeArea',
+				name: 'Intermountain Region, US'
+			},
+			url: 'https://nv-marketing.com/services/reputation-management'
+		},
+		{
+			'@type': 'Service',
 			name: 'Web Design',
 			description:
 				'Custom website design tailored to small businesses in the Intermountain region, focused on user experience, brand identity, and conversion.',
@@ -42,22 +58,6 @@ const servicesSchema = {
 				name: 'Intermountain Region, US'
 			},
 			url: 'https://nv-marketing.com/services/web-development'
-		},
-		{
-			'@type': 'Service',
-			name: 'SEO',
-			description:
-				'Search engine optimization services to help small businesses in the Intermountain region grow organic traffic and improve search visibility.',
-			provider: {
-				'@type': 'Organization',
-				name: 'NV Marketing',
-				url: 'https://nv-marketing.com'
-			},
-			areaServed: {
-				'@type': 'AdministrativeArea',
-				name: 'Intermountain Region, US'
-			},
-			url: 'https://nv-marketing.com/services/seo'
 		}
 	]
 };
@@ -65,7 +65,7 @@ const servicesSchema = {
 export const metadata = {
 	title: 'Services',
 	description:
-		'Explore NV Marketing services: custom web design, web development, and SEO — all priced for small-business budgets in the Intermountain region.',
+		'Explore NV Marketing services: custom web design, web development, and reputation management — all priced for small-business budgets in the Intermountain region.',
 	alternates: {
 		canonical: '/services'
 	}
