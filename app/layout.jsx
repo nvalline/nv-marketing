@@ -17,7 +17,7 @@ const organizationSchema = {
 	url: 'https://nv-marketing.com',
 	logo: 'https://nv-marketing.com/_next/static/media/logo_dark.0d6f6727.png',
 	description:
-		'Web design, development, and SEO for small businesses in the Intermountain region.',
+		'Web design, development, and reputation management for small businesses in the Intermountain region.',
 	address: {
 		'@type': 'PostalAddress',
 		addressLocality: 'Midway',
@@ -60,10 +60,10 @@ const montserrat = Montserrat({
 export const metadata = {
 	title: {
 		template: '%s | NV Marketing',
-		default: 'NV Marketing | Web Design, Development & SEO — Intermountain Region'
+		default: 'NV Marketing | Web Design, Development & Reputation Management — Intermountain Region'
 	},
 	description:
-		'NV Marketing helps small businesses in the Intermountain region build websites and grow organic traffic with web design, development, and SEO.',
+		'NV Marketing helps small businesses in the Intermountain region build websites, earn 5-star reviews, and grow with web design, development, and reputation management.',
 	metadataBase: new URL('https://nv-marketing.com')
 };
 

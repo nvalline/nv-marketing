@@ -21,18 +21,6 @@
 		color: var(--clr-blue-dark);
 	}
 
-	&__pricing {
-		margin-top: 0.75rem;
-		font-size: var(--fs-p);
-		color: var(--clr-blue-dark);
-		opacity: 0.8;
-
-		span {
-			font-weight: 700;
-			color: var(--clr-green-light);
-		}
-	}
-
 	&__steps {
 		list-style: none;
 		display: flex;

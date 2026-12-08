@@ -7,7 +7,7 @@ import LeftLines from '../components/misc/LeftLines';
 export const metadata = {
 	title: 'Contact',
 	description:
-		'Get in touch with NV Marketing to discuss your website, SEO strategy, or digital marketing. Serving small businesses in the Intermountain region.',
+		'Get in touch with NV Marketing to discuss your website, online reputation, or digital marketing. Serving small businesses in the Intermountain region.',
 	alternates: {
 		canonical: '/contact'
 	}

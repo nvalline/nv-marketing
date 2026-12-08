@@ -24,7 +24,7 @@ export default function Hero() {
 					className={styles.hero__content}
 				>
 					<motion.h1 variants={heroContentVars} className={styles.hero__header}>
-						Web Design, Development &amp; SEO for <span>Small Businesses</span>{' '}
+						Web Design, Development &amp; Reputation Management for <span>Small Businesses</span>{' '}
 						in the Intermountain West
 					</motion.h1>
 					<motion.p
@@ -50,7 +50,7 @@ export default function Hero() {
 				>
 					<Image
 						src={mainImg}
-						alt='Web Design, Development, & SEO'
+						alt='Web Design, Development, & Reputation Management'
 						height={507}
 						width={422}
 						// style={{ width: '100%', height: 'auto' }}

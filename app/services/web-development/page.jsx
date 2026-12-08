@@ -41,7 +41,7 @@ const deliverables = [
 	'Custom-coded website tailored to your business',
 	'Contact forms and lead capture integrations',
 	'Fast load times and Core Web Vitals optimization',
-	'Secure, reliable hosting included in your subscription',
+	'Secure, reliable hosting and ongoing support',
 	'Mobile-first, fully responsive build',
 	'Accessibility best practices built in'
 ];
@@ -74,14 +74,14 @@ const faqs = [
 			'We build with modern web technologies focused on performance and maintainability. Every site is custom, no page builders, no bloated templates slowing you down.'
 	},
 	{
-		question: 'What does the monthly subscription include?',
+		question: 'Do you provide hosting and ongoing support?',
 		answer:
-			'Your subscription covers development, hosting, and ongoing support. Everything you need to keep your site live, fast, and up to date. No surprise bills, no technical headaches.'
+			'Yes. We handle hosting and ongoing support. Everything you need to keep your site live, fast, and up to date. No technical headaches.'
 	},
 	{
 		question: 'What happens if I want changes after launch?',
 		answer:
-			'Your plan includes a revision window after launch to make sure everything is just right. After that period, additional changes are billed at an hourly rate. We will always give you a clear estimate before any work begins.'
+			'Every project includes a revision window after launch to make sure everything is just right. After that period, additional changes are billed at an hourly rate. We will always give you a clear estimate before any work begins.'
 	}
 ];
 

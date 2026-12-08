@@ -12,10 +12,10 @@ import ValueProps from './components/home/ValueProps';
 
 export const metadata = {
 	title: {
-		absolute: 'NV Marketing | Web Design, Development & SEO — Intermountain Region'
+		absolute: 'NV Marketing | Web Design, Development & Reputation Management — Intermountain Region'
 	},
 	description:
-		'NV Marketing helps small businesses in the Intermountain region build websites and grow organic traffic with web design, development, and SEO.',
+		'NV Marketing helps small businesses in the Intermountain region build websites, earn 5-star reviews, and grow with web design, development, and reputation management.',
 	alternates: {
 		canonical: '/'
 	}

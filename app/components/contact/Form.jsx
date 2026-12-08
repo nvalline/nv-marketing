@@ -115,7 +115,7 @@ export default function Form() {
 						Service Inquiry
 					</option>
 					<option value='Web Design/Development'>Web Design/Development</option>
-					<option value='SEO'>SEO</option>
+					<option value='Reputation Management'>Reputation Management</option>
 					<option value='Other'>Other</option>
 				</select>
 			</div>
