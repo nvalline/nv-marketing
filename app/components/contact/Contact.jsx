@@ -30,7 +30,7 @@ export default function Contact() {
 						hear from you and help turn your dreams into digital realities.
 					</p>
 					<a
-						href='https://calendly.com/nv-marketing-llc'
+						href='https://links.nv-marketing.com/widget/bookings/nate-onboarding-call-1f79238a-be61-4f05-9aac-903e98ee573e'
 						target='_blank'
 						rel='noopener noreferrer'
 					>

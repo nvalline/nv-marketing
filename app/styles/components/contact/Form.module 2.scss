@@ -1,0 +1,16 @@
+/* ----- Contact Page - Form Styles (GoHighLevel embed)
+----- */
+
+.form {
+	margin-top: 1rem;
+	width: 100%;
+
+	&__iframe {
+		display: block;
+		width: 100%;
+		// Fallback until form_embed.js sets the real height from the form's content
+		min-height: 500px;
+		border: none;
+		border-radius: 8px;
+	}
+}

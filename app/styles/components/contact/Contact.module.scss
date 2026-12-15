@@ -36,6 +36,7 @@
 		color: var(--clr-blue-dark);
 		opacity: 0.9;
 		text-align: center;
+		width: 100%;
 
 		@include breakpoint-up(xl) {
 			max-width: 400px;
@@ -73,18 +74,18 @@
 	&__arrows {
 		margin: 2rem auto;
 		position: relative;
-		height: 120px;
-		width: 120px;
+		height: 80px;
+		width: 80px;
 
 		@include breakpoint-up(lg) {
-			height: 150px;
-			width: 150px;
+			height: 100px;
+			width: 100px;
 		}
 
 		@include breakpoint-up(xl) {
 			margin: 0 auto;
 			position: absolute;
-			top: 35%;
+			top: 10%;
 			transform: translateY(-50%) rotate(90deg);
 		}
 	}
