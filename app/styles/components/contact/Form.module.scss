@@ -1,81 +1,16 @@
-/* ----- Contact Page - Form Styles
+/* ----- Contact Page - Form Styles (GoHighLevel embed)
 ----- */
 
-@use '../../abstracts/' as *;
-
 .form {
-	&__input,
-	&__textarea {
-		margin-top: 1rem;
-		padding: 0.75rem 1.5rem;
-		width: 100%;
-		background-color: var(--clr-white-light);
-		border: none;
-		border-radius: 10px;
-
-		&::placeholder {
-			color: var(--clr-blue-dark);
-			opacity: 0.7;
-		}
-	}
-
-	&__nameRow {
-		display: flex;
-		gap: 1rem;
-		margin-top: 1rem;
-
-		> * {
-			flex: 1;
-			margin-top: 0;
-		}
-
-		@include breakpoint-down('sm') {
-			flex-direction: column;
-			gap: 0;
-
-			> * + * {
-				margin-top: 1rem;
-			}
-		}
-	}
-
-	&__select {
-		padding: 0.75rem 1.5rem;
-		width: 100%;
-		background-color: var(--clr-white-light);
-		border: none;
-		border-radius: 10px;
-		color: var(--clr-blue-dark);
-		cursor: pointer;
-
-		&[data-placeholder='true'] {
-			opacity: 0.7;
-		}
-	}
-
-	&__honeypot {
-		position: absolute;
-		left: -9999px;
-		width: 1px;
-		height: 1px;
-		opacity: 0;
-		pointer-events: none;
-	}
-
-	&__btn {
-		margin: 2rem auto 0;
-		width: 180px;
-	}
-}
-
-.success {
 	margin-top: 1rem;
-	font-size: var(--fs-p);
-	color: var(--clr-green-mid-light);
-}
+	width: 100%;
 
-.error {
-	margin-top: 1rem;
-	font-size: var(--fs-p);
-	color: red;
+	&__iframe {
+		display: block;
+		width: 100%;
+		// Fallback until form_embed.js sets the real height from the form's content
+		min-height: 500px;
+		border: none;
+		border-radius: 8px;
+	}
 }
